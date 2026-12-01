@@ -449,8 +449,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.69, y: 0.95}
+  m_Offset: {x: 0.019131362, y: 0.0031885803}
+  m_Size: {x: 0.44766963, y: 0.8160805}
   m_Direction: 0
 --- !u!1 &410741483
 GameObject:
